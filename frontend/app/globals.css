@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #ffffff;
+    color: #111827;
+  }
+
+  * {
+    border-color: #e5e7eb;
+  }
+}
+
+.prose-insureai {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #111827;
+}
+
+.prose-insureai p {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-insureai p:first-child {
+  margin-top: 0;
+}
+
+.prose-insureai ul,
+.prose-insureai ol {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+}
+
+.prose-insureai ul {
+  list-style-type: disc;
+}
+
+.prose-insureai ol {
+  list-style-type: decimal;
+}
+
+.prose-insureai li {
+  margin: 0.25rem 0;
+}
+
+.prose-insureai table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.prose-insureai th,
+.prose-insureai td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.prose-insureai th {
+  background-color: #f8fafc;
+  font-weight: 600;
+}
+
+.prose-insureai code {
+  background-color: #f1f5f9;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.prose-insureai pre {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+
+.prose-insureai pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
