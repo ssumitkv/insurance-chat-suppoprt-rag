@@ -118,3 +118,14 @@ make format        # ruff format
 ## Future Roadmap
 
 OpenAI / Bedrock / Gemini providers, S3 storage, OCR (Textract/Tesseract), hybrid search + RRF, cross-encoder reranking, parent-child retrieval, semantic caching, LangSmith tracing, claims API integration, human handoff, voice/WhatsApp, rate limiting, SSO.
+
+
+## Screens
+
+![ Screen](docs/images/login-screen.png)
+![ Screen](docs/images/document-upload.png)
+![ Screen](docs/images/RAG-play-ground.png)
+![ Analytics Screen](docs/images/analytics-screen.png)
+![ Screen](docs/images/customer-query-sample.png)
+
+
