@@ -1,0 +1,47 @@
+[
+  {
+    "question": "Does my policy cover maternity expenses?",
+    "expected_pages": [4, 10],
+    "key_facts": ["normal delivery", "caesarean", "24 months", "50,000"]
+  },
+  {
+    "question": "What is the waiting period for maternity benefits?",
+    "expected_pages": [4, 5, 10],
+    "key_facts": ["24 months"]
+  },
+  {
+    "question": "What is the maximum maternity benefit?",
+    "expected_pages": [4, 5, 10],
+    "key_facts": ["50,000", "2 live deliveries"]
+  },
+  {
+    "question": "Are pre-existing diseases covered?",
+    "expected_pages": [5, 6, 10],
+    "key_facts": ["36 months", "disclosed"]
+  },
+  {
+    "question": "What documents are required for a reimbursement claim?",
+    "expected_pages": [10],
+    "key_facts": ["Claim Form", "discharge summary", "itemized hospital final bill", "pharmacy bills", "diagnostic test reports"]
+  },
+  {
+    "question": "Is dental treatment covered?",
+    "expected_pages": [7],
+    "key_facts": ["NOT covered", "accident", "inpatient hospitalization", "24 hours"]
+  },
+  {
+    "question": "What is excluded from my policy?",
+    "expected_pages": [8],
+    "key_facts": ["Cosmetic", "Weight-Loss", "Experimental", "Self-Inflicted", "War"]
+  },
+  {
+    "question": "How can I initiate a cashless claim?",
+    "expected_pages": [9],
+    "key_facts": ["Network Hospital", "Pre-Authorization Form", "48 hours", "24 hours"]
+  },
+  {
+    "question": "Is cosmetic surgery covered?",
+    "expected_pages": [8, 10],
+    "key_facts": ["excluded", "reconstruction", "accident", "burn", "cancer"]
+  }
+]
