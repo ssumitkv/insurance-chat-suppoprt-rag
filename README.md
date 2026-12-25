@@ -12,6 +12,40 @@ InsureAI is a full-stack Retrieval-Augmented Generation (RAG) customer support p
 
 See [docs/architecture.md](docs/architecture.md), [docs/rag-design.md](docs/rag-design.md), [docs/api-contract.md](docs/api-contract.md), and [docs/decisions.md](docs/decisions.md).
 
+## System Architecture
+
+
+```mermaid
+flowchart TD
+    C[Customer] --> UI[Next.js Chat Interface]
+    A[Admin] --> UI
+    UI --> API[Python FastAPI Backend]
+
+    API --> AUTH[JWT Authentication]
+    API --> CHAT[Chat Service]
+    API --> ADMIN[Document Management Service]
+
+    CHAT --> LG[LangGraph RAG Workflow]
+    LG --> LC[LangChain Retrieval Pipeline]
+    LC --> EMB[Ollama Embedding Model]
+    LC --> VDB[(PostgreSQL + pgvector)]
+    LG --> LLM[Ollama LLM]
+    LLM --> LG
+    LG --> SSE[SSE Response Streaming]
+    SSE --> UI
+
+    ADMIN --> PDF[PDF Upload]
+    PDF --> WORKER[Background Ingestion Worker]
+    WORKER --> EXTRACT[PyMuPDF Text Extraction]
+    EXTRACT --> CHUNK[Text Chunking]
+    CHUNK --> EMB
+    EMB --> VDB
+
+    API --> DB[(PostgreSQL)]
+    WORKER --> DB
+```
+
+
 ## Prerequisites
 
 - **Docker Desktop** (for PostgreSQL + `pgvector`, or full stack)
